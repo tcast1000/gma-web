@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Mother's Day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <div class="sky-bg"></div>
+
+        <div id="flower-message"></div>
+
+        <div id="garden">
+            <div class="cloud c1"></div>
+            <div class="cloud c2"></div>
+            <div class="cloud c3"></div>
+
+            <div id="sun" class="interactive" data-action="sun"></div>
+
+            <div id="sun-shine"></div>
+
+            <div id="watering-can" class="interactive" data-action="water"></div>
+
+            <div id="clock" class="interactive locked" data-action="clock">
+                <div class="clock-face">
+                    <div class="clock-hand hour"></div>
+                    <div class="clock-hand minute"></div>
+                    <div class="clock-dot"></div>
+                </div>
+            </div>
+
+            <div class="ground"></div>
+
+            <div id="mound">
+                <div id="plant">
+                    <div class="bloom"></div>
+                </div>
+            </div>
+
+            <div id="hint">tap the glowing items!</div>
+        </div>
+
+        <div id="water-drops"></div>
+
+        <div id="envelope">
+            <div class="envelope-body">
+                <div class="envelope-flap"></div>
+                <div class="envelope-seal"></div>
+            </div>
+        </div>
+
+        <div id="flower-browser">
+            <div class="browser-display">
+                <button class="browser-arrow browser-prev">&#9664;</button>
+                <div class="browser-viewer">
+                    <div class="browser-image"></div>
+                    <div class="browser-label">Orchid #1</div>
+                </div>
+                <button class="browser-arrow browser-next">&#9654;</button>
+            </div>
+            <div class="browser-dropdown">
+                <button class="dropdown-toggle"><span class="dropdown-text">Orchid #1</span> &#9660;</button>
+                <div class="dropdown-menu"></div>
+            </div>
+        </div>
+
+        <div id="modal">
+            <div class="modal-backdrop"></div>
+            <div class="modal-content">
+                <button id="modal-close">&times;</button>
+                <div class="letter-scroll">
+                    <div class="letter-body">
+                        <p>Dear [Recipient],</p>
+                        <p>Your heartfelt message goes here. Write something personal and meaningful for the person you are gifting this to.</p>
+                        <p>Add as many paragraphs as you need. The modal will scroll if your letter is longer than the screen.</p>
+                        <p class="letter-sign">With love,<br>[Your Name]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

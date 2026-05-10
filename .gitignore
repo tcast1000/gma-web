@@ -1,0 +1,16 @@
+# Personal / private files
+assets/letter.pdf
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Vercel
+.vercel/
